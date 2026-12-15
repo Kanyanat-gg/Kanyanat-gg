@@ -1,60 +1,16 @@
-<div align="center">
-
-# ชื่อ นามสกุล
-### ตำแหน่งงาน / ความเชี่ยวชาญ
-
-แนะนำตัวสั้น ๆ ในหนึ่งประโยค โดยระบุจุดแข็งและคุณค่าที่คุณมอบให้
-
-[Portfolio](https://example.com) · [LinkedIn](https://linkedin.com/in/your-profile) · [อีเมล](mailto:your.email@example.com)
-
-</div>
-
----
-
-## เกี่ยวกับฉัน
-
-เขียนแนะนำตัว 2–3 ประโยค ครอบคลุมประสบการณ์ ความถนัด และเป้าหมายในการทำงาน
-
-- **ที่อยู่:** เมือง, ประเทศ หรือ Remote
-- **ประสบการณ์:** X ปี ในสายงาน...
-- **สนใจ:** บทบาทหรือโอกาสที่กำลังมองหา
-
-## ทักษะ
-
-| ด้าน | รายละเอียด |
-|---|---|
-| ทักษะหลัก | ทักษะ 1 · ทักษะ 2 · ทักษะ 3 |
-| เครื่องมือ | เครื่องมือ 1 · เครื่องมือ 2 · เครื่องมือ 3 |
-| ภาษา | ภาษา — ระดับความสามารถ |
-
-## ผลงานเด่น
-
-### [ชื่อโปรเจกต์]
-สรุปปัญหาที่โปรเจกต์แก้ไข บทบาทของคุณ และผลลัพธ์ที่เกิดขึ้น
-
-- **ผลงาน:** ระบุผลลัพธ์ที่วัดได้ เช่น ลดเวลาทำงาน 20%
-- **ทักษะ/เทคโนโลยี:** รายการที่เกี่ยวข้อง
-- **ลิงก์:** [ดูผลงาน](https://example.com) · [ซอร์สโค้ด](https://github.com/your-username)
-
-### [ชื่อโปรเจกต์ที่สอง]
-สรุปผลงาน บทบาท และผลลัพธ์ พร้อมแนบลิงก์ที่เกี่ยวข้อง
-
-## ประสบการณ์
-
-### [ตำแหน่งงาน] — [ชื่อองค์กร]
-*เดือน ปี – เดือน ปี · เมือง หรือ Remote*
-
-- อธิบายความรับผิดชอบและผลงาน โดยเน้นผลลัพธ์ที่ชัดเจน
-- ใช้ตัวเลขหรือข้อมูลประกอบเมื่อมี
-
-## การศึกษาและใบรับรอง
-
-- **[วุฒิการศึกษา / หลักสูตร]** — [สถาบัน], [ปี]
-- **[ใบรับรอง]** — [หน่วยงาน], [ปี]
-
-## ติดต่อ
-
-พร้อมพูดคุยเกี่ยวกับ [หัวข้อหรือโอกาสที่สนใจ]
-
-- **อีเมล:** [your.email@example.com](mailto:your.email@example.com)
-- **LinkedIn:** [โปรไฟล์ของคุณ](https://linkedin.com/in/your-profile)
+## About Me
+My name is Kanyanat Seehangkote
+Born 25/05/2005 | Age 21
+- **Hobbies:** Listening to music, reading books
+## Strengths
+Open to others' opinions
+Eager to learn new things
+Responsible
+- **Skills/Technologies:** SQL Server, MongoDB
+- **Languages:** C, Java, Python
+## Education
+Bachelor's degree, Kasetsart University, Sriracha Campus,
+Faculty of Science, Digital Science and Technology
+## Contact
+- **Email:** ksrihangkote@gmail.com
+- **Address:** 50/390, Nong Prue Subdistrict, Bang Lamung District, Chon Buri Province
